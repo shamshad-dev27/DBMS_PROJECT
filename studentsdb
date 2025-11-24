@@ -1,0 +1,10 @@
+Table: students
+	id(int)
+	name(string)
+	age(int)
+1	Alice	22	
+2	Bob	22	
+2	washim 	22	
+2	sahi	20	
+2	shamshad	21	
+
